@@ -253,8 +253,10 @@ def rules_page(state: State) -> Page:
         "1. This is a two player game played on the same device.\n",
         "2. Each player starts with five random cards distrubuted from the deck.\n",
         "3. Each player will take turns placing their cards down that correspond to the card on top of the deck.\n",
-        "4. If you do not have a vaild card that can be played you must choose a card from the deck pile. After this your turn ends.\n",
-        "5. If your card does not match, the game shows an error and it stays your turn until you place a valid card down.\n",
+        "4. If you don't have a valid card that can be played, "
+            "you must draw another card from the draw pile.\n",
+        "5. If your card does not match, the website displays "
+            "an error message, and you must choose a different card.\n",
         "6. The first player to get rid of every card in their hand wins the game!\n",
         "Our UNO version uses number cards only that does not include Skip, Reverse, Draw Two, or Wild cards.\n",
         Button("Back to Game", "game_page"),
